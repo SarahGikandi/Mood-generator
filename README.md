@@ -1,6 +1,6 @@
 # Mood generator 🥰
 
-A simple Python program that saves your daily moods into a text file with the current date and time.
+A simple Python program that saves moods into a text file with the current date and time.
 
 ## Features
 
